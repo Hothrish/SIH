@@ -1,0 +1,20 @@
+[
+  {
+    "case_id": "arch-001",
+    "question": "What architecture does the research team report and how does it process sequences?",
+    "user_id": 1,
+    "source_ids": [1],
+    "ground_truth_ids": ["EVID-1-0000"],
+    "ground_truth": "The team reports a new Transformer architecture that uses attention to process sequences.",
+    "output_type": "executive_summary"
+  },
+  {
+    "case_id": "eval-002",
+    "question": "What did the evaluation find about translation quality?",
+    "user_id": 1,
+    "source_ids": [1],
+    "ground_truth_ids": ["EVID-1-0000"],
+    "ground_truth": "Evaluation found improved translation quality.",
+    "output_type": "executive_summary"
+  }
+]

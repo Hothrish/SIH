@@ -1,0 +1,9 @@
+# Optional evaluation extras. The deterministic and embedding-based metrics in
+# evaluation/ need nothing beyond requirements.txt; these are only for the
+# RAGAS judge path (python -m evaluation.run_eval --ragas).
+#
+# Install into the same virtualenv:  pip install -r requirements-eval.txt
+-r requirements.txt
+ragas>=0.2,<0.4
+datasets>=2.19,<5
+langchain-core>=0.3,<1
